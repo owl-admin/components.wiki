@@ -1,5 +1,5 @@
 * 列表组件
-    * [导入按钮](/导入按钮)
+    * [导入按钮](导入按钮)
     * [Gitee](https://gitee.com/slowlyo/owl-admin)
 * 详情组件
     * [论坛](https://github.com/orgs/owl-admin/discussions)
