@@ -1,4 +1,4 @@
-## 示例
+## 使用示例
 
 ```php
 comp()->listImage('image', '图片');
