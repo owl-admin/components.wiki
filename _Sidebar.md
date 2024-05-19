@@ -1,9 +1,9 @@
-* 列表组件
-    * [Gitee](https://gitee.com/slowlyo/owl-admin
+* __列表组件__
+    * [Gitee](https://gitee.com/slowlyo/owl-admin)
 
-* 详情组件
+* __详情组件__
     * [论坛](https://github.com/orgs/owl-admin/discussions)
     * [QQ群](https://jq.qq.com/?_wv=1027&k=5La4Ir6c)
 
-* 其他组件
+* __其他组件__
     * [导入按钮](导入按钮)
