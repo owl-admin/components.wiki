@@ -8,8 +8,9 @@
     * [表单排序字段](表单排序字段)
 
 * __详情组件__
-    * [论坛](https://github.com/orgs/owl-admin/discussions)
-    * [QQ群](https://jq.qq.com/?_wv=1027&k=5La4Ir6c)
+    * [详情 Tag](详情-Tag)
+    * [详情图片](详情图片)
+    * [详情图片(可下载)](详情图片(可下载))
 
 * __其他组件__
     * [导入按钮](导入按钮)
